@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seller's Admin Page</title>
+</head>
+<body>
+  <form id="product-form">
+    <label for="price">Selling Price:</label>
+    <input type="number" id="price" min="0" step="any" required>
+
+    <label for="name">Product Name:</label>
+    <input type="text" id="name" required>
+
+    <button type="submit">Add Product</button>
+  </form>
+
+  <h2>Products</h2>
+  <ul id="product-list"></ul>
+
+  <h3>Total Value Worth of Products: Rs <span id="total-value">0</span></h3>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
